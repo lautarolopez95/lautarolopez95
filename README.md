@@ -15,7 +15,7 @@ Apasionado por transformar datos complejos en decisiones estratégicas y automat
 
 ### 📂 Proyectos Destacados
 
-#### 🏢 [Corporate Analytics & Automation Portfolio](./corporate-analytics-portfolio)
+#### 🏢 [Corporate Analytics & Automation Portfolio](https://github.com/lautarolopez95/corporate-analytics-portfolio)
 Una colección de **casos de estudio** de soluciones desarrolladas para entornos industriales reales (Aguas de Origen S.A. (JV Danone-CCU). 
 *Por motivos de confidencialidad, se presentan las arquitecturas, el impacto en el negocio y datos anonimizados/mockups.*
 
@@ -25,12 +25,12 @@ Una colección de **casos de estudio** de soluciones desarrolladas para entornos
 *   **Maintenance Orders Compliance:** Panel operativo para medir el cumplimiento de órdenes de trabajo en **Data Studio**.
 *   **SAP Tickets Resolution (OTIF):** Dashboard en **Data Studio** para el seguimiento del indicador OTIF en la resolución de tarjetas.
 
-#### 🛒 [E-commerce Briquettes Automation](./ecommerce-briquettes-automation)
+#### 🛒 [E-commerce Briquettes Automation](https://github.com/lautarolopez95/ecommerce-briquettes-automation)
 Desarrollo de una tienda online para la venta de briquetas (Vanilla HTML/CSS/JS).
 *   Integración con API de Mercado Pago para procesamiento de pagos.
 *   Automatización de base de datos para el descuento de stock en tiempo real.
 
-#### 📊 [ERP Custom (AppScript) para Venta de Combustibles Sólidos](./erp-appscript-briquettes)
+#### 📊 [ERP Custom (AppScript) para Venta de Combustibles Sólidos](https://github.com/lautarolopez95/erp-appscript-briquettes)
 Sistema integral de gestión (ERP) desarrollado a medida en Google Apps Script para un negocio de carbón, leña y briquetas.
 *   Módulos de compras, ventas y producción.
 *   Alertas automatizadas de quiebre de stock.
