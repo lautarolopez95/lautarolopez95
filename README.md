@@ -21,7 +21,8 @@ Una colección de **casos de estudio** de soluciones desarrolladas para entornos
 
 *   **LILA App & Dashboard:** Gestión de tareas operativas (Limpieza, Inspección, Lubricación y Ajustes) desarrollada en AppSheet.
 *   **Efficiency Tracking & Reliability Dashboards:** Suite de análisis de OEE (Streamlit) y monitoreo de confiabilidad MTBF/MTTR (Looker Studio) a partir de una misma extracción de SAP.
-*   **Maintenance Expenses & Orders Tracker:** Seguimiento financiero y de cumplimiento de órdenes de mantenimiento en **Data Studio**.
+*   **Maintenance Expenses Tracker:** Seguimiento financiero y control presupuestario de mantenimiento en **Data Studio**.
+*   **Maintenance Orders Compliance:** Panel operativo para medir el cumplimiento de órdenes de trabajo en **Data Studio**.
 *   **SAP Tickets Resolution (OTIF):** Dashboard en **Data Studio** para el seguimiento del indicador OTIF en la resolución de tarjetas.
 
 #### 🛒 [E-commerce Briquettes Automation](./ecommerce-briquettes-automation)
@@ -34,6 +35,15 @@ Sistema integral de gestión (ERP) desarrollado a medida en Google Apps Script p
 *   Módulos de compras, ventas y producción.
 *   Alertas automatizadas de quiebre de stock.
 *   Dashboard conectado para análisis de rentabilidad por producto y cliente.
+
+---
+
+### 📈 Estadísticas de GitHub
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=lautarolopez95&show_icons=true&theme=radium" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lautarolopez95&layout=compact&theme=radium" alt="Top Languages" />
+</div>
 
 ---
 
