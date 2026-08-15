@@ -37,15 +37,6 @@ Sistema integral de gestión (ERP) desarrollado a medida en Google Apps Script p
 
 ---
 
-### 📈 Estadísticas de GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lautarolopez95&show_icons=true&theme=radium" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lautarolopez95&layout=compact&theme=radium" alt="Top Languages" />
-</div>
-
----
-
 ### 📫 Contáctame
 
 - LinkedIn: [linkedin.com/in/lautaro-lopez](https://www.linkedin.com/in/lautaro-l%C3%B3pez-02b88822b/) *(Nota: Actualiza este link con la URL exacta de tu perfil)*
